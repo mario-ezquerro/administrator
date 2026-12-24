@@ -18,8 +18,8 @@ Inspirado con humor en el *Administrator* de *Phineas y Ferb* (ese sistema centr
 
 ## Estado actual
 
-**Fase 0 — Estrategia y Arquitectura.**  
-La documentación fundacional define el diseño conceptual, las garantías de seguridad y la hoja de ruta. Las decisiones técnicas base (`DEC-01` a `DEC-06`) están registradas como abiertas antes de iniciar el desarrollo de la Fase 1.
+**Fase 0 completada para el arranque de Fase 1.**  
+La documentación fundacional y las decisiones base para la Fase 1 (`DEC-01`, `DEC-02`, `DEC-04`) están resueltas en los ADRs: ejecución 100 % en Docker, stack híbrido Go + Python, Docker Model Runner activado y primer corte vertical de análisis de red/servicios N0. Listo para iniciar el *scaffold* de Fase 1.
 
 ## Documentación
 
@@ -32,6 +32,7 @@ La documentación fundacional define el diseño conceptual, las garantías de se
 | [05 — Decisiones Abiertas](docs/05-decisiones-abiertas.md) | Preguntas pre-ADR (`DEC-01` a `DEC-06`) que deben resolverse antes de implementar la Fase 1. |
 | [ADR-0001 — Entorno Local y Primer Corte Vertical](docs/adr/0001-entorno-local-y-primer-corte-vertical.md) | Hardware local confirmado (Apple M3 Max, 48 GB), motor LLM previsto y primer corte vertical de análisis de red N0. |
 | [ADR-0002 — Contenerización Total con Docker](docs/adr/0002-contenerizacion-total-docker.md) | Regla global de ejecución en Docker Compose, opciones de inferencia LLM y alcance L3/L4/L7 de red en macOS/Linux. |
+| [ADR-0003 — Stack Híbrido (Go + Python) y Docker Model Runner](docs/adr/0003-stack-hibrido-go-python-y-model-runner.md) | Arquitectura híbrida Go (MCP red/CLI) + Python (orquestador/agentes), Docker Model Runner activado y estructura inicial de Fase 1. |
 
 ## Licencia
 
