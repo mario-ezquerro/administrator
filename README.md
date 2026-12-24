@@ -1,1 +1,31 @@
 # administrator
+
+Plano de control agéntico **100 % local (on-premise)** para la operación, documentación y gobierno de infraestructura institucional.
+
+Inspirado con humor en el *Administrator* de *Phineas y Ferb* (ese sistema central capaz de controlar toda la infraestructura desde un único punto), pero diseñado con rigor de ingeniería institucional como el sucesor natural de los portales web CRUD, las wikis obsoletas y las CMDB mantenidas a mano.
+
+## Tesis central
+
+- **Operación *Intent-First*:** en lugar de navegar decenas de formularios y paneles web (Proxmox, vSphere, Portainer, wikis, tickets), los operadores expresan qué necesitan en lenguaje natural y el sistema investiga, planifica y coordina.
+- **Cerebro probabilístico, manos deterministas:** la IA local razona, consulta estado y genera código/planes; la ejecución real ocurre únicamente mediante herramientas deterministas (OpenTofu/Terraform, Ansible, manifiestos declarativos, APIs tipadas y GitOps).
+- **100 % local y soberano:** inferencia, memoria, secretos, repositorios y auditoría residen íntegramente en la infraestructura de la institución (preparado para entornos aislados / *air-gapped*).
+- **Agentes pequeños, especializados y enchufables:** en vez de un bot monolítico con acceso ilimitado, `administrator` orquesta agentes modulares definidos por contrato que se crean a medida según las necesidades reales del entorno.
+
+## Estado actual
+
+**Fase 0 — Estrategia y Arquitectura.**  
+La documentación fundacional define el diseño conceptual, las garantías de seguridad y la hoja de ruta. Las decisiones técnicas base (`DEC-01` a `DEC-06`) están registradas como abiertas antes de iniciar el desarrollo de la Fase 1.
+
+## Documentación
+
+| Documento | Descripción |
+| --- | --- |
+| [01 — Visión y Estrategia](docs/01-vision-y-estrategia.md) | Tesis frente a los frontales web clásicos, alcance institucional, principios rectores y anti-objetivos. |
+| [02 — Arquitectura](docs/02-arquitectura.md) | Diseño en 6 capas, diagrama de flujo, recorrido extremo a extremo y modelo de amenazas. |
+| [03 — Contrato de Agentes y MCP](docs/03-contrato-agentes-y-mcp.md) | Especificación declarativa `agent.yaml`, reglas para servidores MCP locales y ciclo de vida de agentes. |
+| [04 — Hoja de Ruta](docs/04-hoja-de-ruta.md) | Fases incrementales por cortes verticales, entregables, criterios de salida y métricas de éxito. |
+| [05 — Decisiones Abiertas](docs/05-decisiones-abiertas.md) | Preguntas pre-ADR (`DEC-01` a `DEC-06`) que deben resolverse antes de implementar la Fase 1. |
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
