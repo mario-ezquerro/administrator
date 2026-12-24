@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.webp" alt="Administrator — Global Network Control" width="380" />
+</p>
+
 # administrator
 
 Plano de control agéntico **100 % local (on-premise)** para la operación, documentación y gobierno de infraestructura institucional.
@@ -25,6 +29,7 @@ La documentación fundacional define el diseño conceptual, las garantías de se
 | [03 — Contrato de Agentes y MCP](docs/03-contrato-agentes-y-mcp.md) | Especificación declarativa `agent.yaml`, reglas para servidores MCP locales y ciclo de vida de agentes. |
 | [04 — Hoja de Ruta](docs/04-hoja-de-ruta.md) | Fases incrementales por cortes verticales, entregables, criterios de salida y métricas de éxito. |
 | [05 — Decisiones Abiertas](docs/05-decisiones-abiertas.md) | Preguntas pre-ADR (`DEC-01` a `DEC-06`) que deben resolverse antes de implementar la Fase 1. |
+| [ADR-0001 — Entorno Local y Primer Corte Vertical](docs/adr/0001-entorno-local-y-primer-corte-vertical.md) | Hardware local confirmado (Apple M3 Max, 48 GB), motor LLM previsto y primer corte vertical de análisis de red N0. |
 
 ## Licencia
 
