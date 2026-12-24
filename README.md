@@ -13,6 +13,7 @@ Inspirado con humor en el *Administrator* de *Phineas y Ferb* (ese sistema centr
 - **Operación *Intent-First*:** en lugar de navegar decenas de formularios y paneles web (Proxmox, vSphere, Portainer, wikis, tickets), los operadores expresan qué necesitan en lenguaje natural y el sistema investiga, planifica y coordina.
 - **Cerebro probabilístico, manos deterministas:** la IA local razona, consulta estado y genera código/planes; la ejecución real ocurre únicamente mediante herramientas deterministas (OpenTofu/Terraform, Ansible, manifiestos declarativos, APIs tipadas y GitOps).
 - **100 % local y soberano:** inferencia, memoria, secretos, repositorios y auditoría residen íntegramente en la infraestructura de la institución (preparado para entornos aislados / *air-gapped*).
+- **100 % contenerizado en Docker:** todo componente ejecutable se despliega de forma reproducible y aislada mediante Docker Compose, sin dependencias instaladas en el host.
 - **Agentes pequeños, especializados y enchufables:** en vez de un bot monolítico con acceso ilimitado, `administrator` orquesta agentes modulares definidos por contrato que se crean a medida según las necesidades reales del entorno.
 
 ## Estado actual
@@ -30,6 +31,7 @@ La documentación fundacional define el diseño conceptual, las garantías de se
 | [04 — Hoja de Ruta](docs/04-hoja-de-ruta.md) | Fases incrementales por cortes verticales, entregables, criterios de salida y métricas de éxito. |
 | [05 — Decisiones Abiertas](docs/05-decisiones-abiertas.md) | Preguntas pre-ADR (`DEC-01` a `DEC-06`) que deben resolverse antes de implementar la Fase 1. |
 | [ADR-0001 — Entorno Local y Primer Corte Vertical](docs/adr/0001-entorno-local-y-primer-corte-vertical.md) | Hardware local confirmado (Apple M3 Max, 48 GB), motor LLM previsto y primer corte vertical de análisis de red N0. |
+| [ADR-0002 — Contenerización Total con Docker](docs/adr/0002-contenerizacion-total-docker.md) | Regla global de ejecución en Docker Compose, opciones de inferencia LLM y alcance L3/L4/L7 de red en macOS/Linux. |
 
 ## Licencia
 
